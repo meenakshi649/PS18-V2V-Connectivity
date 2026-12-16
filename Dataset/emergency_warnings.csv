@@ -1,0 +1,11 @@
+Vehicle_A,Vehicle_B,Distance_m,Risk_Level,Warning_Message,Warning_Priority
+V1,V2,275.83,Low,SAFE! No immediate proximity warning.,Normal
+V1,V3,301.63,Low,SAFE! No immediate proximity warning.,Normal
+V1,V4,195.91,Medium,CAUTION! Maintain safe distance.,Warning
+V1,V5,395.57,Low,SAFE! No immediate proximity warning.,Normal
+V2,V3,155.44,Medium,CAUTION! Maintain safe distance.,Warning
+V2,V4,303.46,Low,SAFE! No immediate proximity warning.,Normal
+V2,V5,245.52,Low,SAFE! No immediate proximity warning.,Normal
+V3,V4,409.37,Low,SAFE! No immediate proximity warning.,Normal
+V3,V5,400.88,Low,SAFE! No immediate proximity warning.,Normal
+V4,V5,276.5,Low,SAFE! No immediate proximity warning.,Normal

@@ -1,0 +1,6 @@
+Sender,Receiver,Distance_m,Sender_Speed,Receiver_Speed,Communication_Status
+V1,V2,275.83,31.96,13.0,Connected
+V1,V4,195.91,31.96,38.16,Connected
+V2,V3,155.44,13.0,31.24,Connected
+V2,V5,245.52,13.0,19.13,Connected
+V4,V5,276.5,38.16,19.13,Connected

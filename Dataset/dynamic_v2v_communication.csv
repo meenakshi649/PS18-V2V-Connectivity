@@ -1,0 +1,101 @@
+Time_Seconds,Vehicle_1,Vehicle_2,Distance_m,Communication_Status
+5,V1,V2,323.73,Not Connected
+5,V1,V3,359.69,Not Connected
+5,V1,V4,264.84,Connected
+5,V1,V5,464.71,Not Connected
+5,V2,V3,121.54,Connected
+5,V2,V4,300.56,Not Connected
+5,V2,V5,275.28,Connected
+5,V3,V4,408.06,Not Connected
+5,V3,V5,392.38,Not Connected
+5,V4,V5,250.82,Connected
+10,V1,V2,371.63,Not Connected
+10,V1,V3,427.99,Not Connected
+10,V1,V4,347.64,Not Connected
+10,V1,V5,534.32,Not Connected
+10,V2,V3,98.98,Connected
+10,V2,V4,308.0,Not Connected
+10,V2,V5,305.51,Not Connected
+10,V3,V4,406.97,Not Connected
+10,V3,V5,384.42,Not Connected
+10,V4,V5,225.34,Connected
+15,V1,V2,419.55,Not Connected
+15,V1,V3,502.39,Not Connected
+15,V1,V4,436.52,Not Connected
+15,V1,V5,604.24,Not Connected
+15,V2,V3,96.13,Connected
+15,V2,V4,325.05,Not Connected
+15,V2,V5,336.09,Not Connected
+15,V3,V4,406.11,Not Connected
+15,V3,V5,377.05,Not Connected
+15,V4,V5,200.08,Connected
+20,V1,V2,467.46,Not Connected
+20,V1,V3,580.53,Not Connected
+20,V1,V4,528.4,Not Connected
+20,V1,V5,674.39,Not Connected
+20,V2,V3,114.47,Connected
+20,V2,V4,350.31,Not Connected
+20,V2,V5,366.94,Not Connected
+20,V3,V4,405.48,Not Connected
+20,V3,V5,370.3,Not Connected
+20,V4,V5,175.18,Connected
+25,V1,V2,515.37,Not Connected
+25,V1,V3,661.1,Not Connected
+25,V1,V4,621.96,Not Connected
+25,V1,V5,744.69,Not Connected
+25,V2,V3,146.22,Connected
+25,V2,V4,382.17,Not Connected
+25,V2,V5,398.0,Not Connected
+25,V3,V4,405.07,Not Connected
+25,V3,V5,364.2,Not Connected
+25,V4,V5,150.8,Connected
+30,V1,V2,563.29,Not Connected
+30,V1,V3,743.3,Not Connected
+30,V1,V4,716.54,Not Connected
+30,V1,V5,815.1,Not Connected
+30,V2,V3,184.6,Connected
+30,V2,V4,419.11,Not Connected
+30,V2,V5,429.2,Not Connected
+30,V3,V4,404.89,Not Connected
+30,V3,V5,358.79,Not Connected
+30,V4,V5,127.24,Connected
+35,V1,V2,611.21,Not Connected
+35,V1,V3,826.66,Not Connected
+35,V1,V4,811.79,Not Connected
+35,V1,V5,885.6,Not Connected
+35,V2,V3,226.26,Connected
+35,V2,V4,459.92,Not Connected
+35,V2,V5,460.53,Not Connected
+35,V3,V4,404.94,Not Connected
+35,V3,V5,354.09,Not Connected
+35,V4,V5,105.05,Connected
+40,V1,V2,659.12,Not Connected
+40,V1,V3,910.85,Not Connected
+40,V1,V4,907.48,Not Connected
+40,V1,V5,956.16,Not Connected
+40,V2,V3,269.68,Connected
+40,V2,V4,503.65,Not Connected
+40,V2,V5,491.96,Not Connected
+40,V3,V4,405.21,Not Connected
+40,V3,V5,350.14,Not Connected
+40,V4,V5,85.32,Connected
+45,V1,V2,707.03,Not Connected
+45,V1,V3,995.64,Not Connected
+45,V1,V4,1003.5,Not Connected
+45,V1,V5,1026.77,Not Connected
+45,V2,V3,314.13,Not Connected
+45,V2,V4,549.62,Not Connected
+45,V2,V5,523.49,Not Connected
+45,V3,V4,405.71,Not Connected
+45,V3,V5,346.96,Not Connected
+45,V4,V5,70.14,Connected
+50,V1,V2,754.95,Not Connected
+50,V1,V3,1080.92,Not Connected
+50,V1,V4,1099.75,Not Connected
+50,V1,V5,1097.43,Not Connected
+50,V2,V3,359.22,Not Connected
+50,V2,V4,597.28,Not Connected
+50,V2,V5,555.06,Not Connected
+50,V3,V4,406.44,Not Connected
+50,V3,V5,344.58,Not Connected
+50,V4,V5,62.9,Connected

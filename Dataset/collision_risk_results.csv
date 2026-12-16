@@ -1,0 +1,11 @@
+Vehicle_A,Vehicle_B,Distance_m,Relative_Speed_kmph,Collision_Risk
+V1,V2,275.83,18.96,Low
+V1,V3,301.63,0.72,Low
+V1,V4,195.91,6.2,Medium
+V1,V5,395.57,12.83,Low
+V2,V3,155.44,18.24,Medium
+V2,V4,303.46,25.16,Low
+V2,V5,245.52,6.13,Low
+V3,V4,409.37,6.91,Low
+V3,V5,400.88,12.11,Low
+V4,V5,276.5,19.03,Low
