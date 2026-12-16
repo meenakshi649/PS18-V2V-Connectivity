@@ -12,7 +12,7 @@ st.set_page_config(
 st.title("🚜 V2V Off-Highway Connectivity")
 st.subheader("Vehicle-to-Vehicle Communication and Safety Dashboard")
 
-DATASET = "PS 18 - V2V Off Highway Connectivity/Dataset"
+DATASET = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "Dataset")
 
 
 def load_data(filename):
